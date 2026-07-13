@@ -24,6 +24,6 @@ RUN wget -O /tmp/ExpansionHunter-v5.0.0-linux_x86_64.tar.gz \
     tar -xzf /tmp/ExpansionHunter-v5.0.0-linux_x86_64.tar.gz -C /opt/ExpansionHunter --strip-components=1 && \
     ln -s /opt/ExpansionHunter/bin/ExpansionHunter /usr/local/bin/ExpansionHunter && \
     rm /tmp/ExpansionHunter-v5.0.0-linux_x86_64.tar.gz
-
+RUN echo "VICTOR_IMAGE_1_2" > /IMAGE_MARKER.txt
 
 CMD ["/bin/bash"]
